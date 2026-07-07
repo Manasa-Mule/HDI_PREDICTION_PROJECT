@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # HDI Predictor: Machine Learning Powered Flask Web Application
 
 A professional, interactive, and responsive web application that utilizes Machine Learning to predict the **Human Development Index (HDI)** based on a country's development indicators.
@@ -133,3 +134,6 @@ Our trained Linear Regression model performs with the following statistical trai
 * **R-squared Coefficient ($R^2$):** $99.47\%$ (Excellent fit relative to the mathematical index)
 * **Mean Absolute Error (MAE):** $0.0098$
 * **Root Mean Squared Error (RMSE):** $0.0122$
+=======
+
+>>>>>>> 024c3de9da198844ef6ae6c7000bc2f45678e3d0
